@@ -1,0 +1,12 @@
+{
+    "udpxy_path": "http://10.3.0.1:369",
+    "port_range": [
+        5000,
+        6000
+    ],
+    "timeout": 5,
+    "max_workers": 10,
+    "multicast_range": "238.0.0.0/8",
+    "export_format": "m3u",
+    "auto_save": true
+}
